@@ -1,0 +1,42 @@
+{
+  "dag_run": "manual__data_quality_77477",
+  "dag_state": "success",
+  "airflow_version": "3.3.0",
+  "table": "airflow_pr76504_validation.dq_e2e_20261208_1724.ventas",
+  "table_id": "9c1244cf-596c-4850-8ab9-d66cb514f035",
+  "refresh_ids_by_task": {
+    "refresh_normal": 52889118947946,
+    "refresh_deferrable": 34605494396491,
+    "retry_and_reconnect": 857128607312699
+  },
+  "initial_refresh_at_monitor_creation": 1118659732423347,
+  "remote_states": {
+    "857128607312699": "MONITOR_REFRESH_STATE_SUCCESS",
+    "34605494396491": "MONITOR_REFRESH_STATE_SUCCESS",
+    "52889118947946": "MONITOR_REFRESH_STATE_SUCCESS",
+    "1118659732423347": "MONITOR_REFRESH_STATE_SUCCESS"
+  },
+  "retry_attempts": 2,
+  "reconnected_to": {
+    "table_id": "9c1244cf-596c-4850-8ab9-d66cb514f035",
+    "refresh_id": 857128607312699
+  },
+  "snapshot_metric_history": [
+    [
+      "2026-12-08 20:30:56.257697",
+      "15.0"
+    ],
+    [
+      "2026-12-08 20:36:56.628123",
+      "15.0"
+    ],
+    [
+      "2026-12-08 20:44:40.463238",
+      "30.0"
+    ],
+    [
+      "2026-12-08 20:52:19.195734",
+      "30.0"
+    ]
+  ]
+}
